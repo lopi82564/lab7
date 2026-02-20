@@ -1,7 +1,7 @@
 import tkinter as tk
 
 root = tk.Tk()
-root.title("Дуги и секторы")
+root.title("Диаграмма Дуги и секторы")
 
 canvas = tk.Canvas(root, width=400, height=400, bg="white")
 canvas.pack()
